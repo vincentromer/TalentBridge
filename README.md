@@ -75,7 +75,7 @@ Samtliga collections ska finnas i båda databaserna med identiska valideringsreg
 | name     | String             | string             | Ja              |
 | location     | String              | string              | Nej               |
 | industry     | String             | string              | Nej               |
-| acceptsInterns      | boolean            | bool             | Nej              |
+| acceptsInterns      | Boolean            | bool             | Nej              |
 
 
 **Valideringsregel:**
