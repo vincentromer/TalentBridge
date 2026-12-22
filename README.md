@@ -19,7 +19,7 @@ Projektets fokus ligger på databashantering med MongoDB, Spring Data MongoDB, r
 | Område | Konfiguration |
 |---|---|
 | Java | 25 |
-| Spring Boot | 4.2.3 |
+| Spring Boot | 4.2.1 |
 | Byggverktyg | Maven |
 | Databas | MongoDB Atlas |
 | Ramverk | Spring Data MongoDB |
@@ -144,16 +144,29 @@ Obligatoriska innehållsfält får inte saknas eller vara null. Tomma strängar 
 
 Varje gruppmedlem konfigurerar sina egna miljövariabler. Inloggningsuppgifter får inte sparas i GitHub-repositoryt.
 
-## Repository-tester
+### Ordinarie databaskonfiguration
 
-Varje gruppmedlem ansvarar för två tester:
+Fil: `src/main/resources/application.properties`
 
-1. Kontrollera att ett giltigt dokument kan sparas och hämtas.
-2. Kontrollera att databasvalideringen förhindrar att ett dokument sparas när det obligatoriska fältet är null.
+```properties
+spring.mongodb.uri=${MONGODB_URI}
+spring.mongodb.database=TalentBridge
+```
 
-## Arbetsprocess
+### Testkonfiguration
 
-- Utveckling sker i separata branches.
-- Ändringar förs till main genom Pull Requests.
-- Varje Pull Request granskas av en annan gruppmedlem.
-- Varje gruppmedlem ansvarar för minst två individuella branches: en för modell och repository samt en för tester.
+Fil: `src/test/resources/application.properties`
+
+```properties
+spring.mongodb.uri=${MONGODB_TEST_URI}
+spring.mongodb.database=TalentBridge_Test
+app.run.enabled=false
+```
+
+Inställningen `app.run.enabled=false` förhindrar tillsammans med kontrollen i `run()` att applikationens startkod
+körs under testning.
+
+### Loggning
+
+Spring Boot-bannern är avstängd och loggnivån är satt till WARN för att begränsa konsolutskrifterna.
+Varningar och felmeddelanden visas fortfarande.
