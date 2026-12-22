@@ -71,6 +71,11 @@ Samtliga collections ska finnas i båda databaserna med identiska valideringsreg
 
 | Fält | Java-datatyp | BSON-datatyp | Obligatoriskt |
 |---|---|---|---|
+| id      | String              | Automatiskt _id              | Ja               |
+| name     | String             | string             | Ja              |
+| location     | String              | string              | Nej               |
+| industry     | String             | string              | Nej               |
+| acceptsInterns      | boolean            | bool             | Nej              |
 
 
 **Valideringsregel:**
