@@ -6,13 +6,13 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class TalentbridgeApplication implements CommandLineRunner {
+public class TalentBridgeApplication implements CommandLineRunner {
 
 	@Value("${app.run.enabled:true}")
 	private boolean runEnabled;
 
 	public static void main(String[] args) {
-		SpringApplication.run(TalentbridgeApplication.class, args);
+		SpringApplication.run(TalentBridgeApplication.class, args);
 	}
 
 	@Override
