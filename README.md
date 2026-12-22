@@ -46,6 +46,12 @@ Samtliga collections ska finnas i båda databaserna med identiska valideringsreg
 
 | Fält | Java-datatyp | BSON-datatyp | Obligatoriskt |
 |---|---|---|---|
+| id | String | objectId | Nej |
+| name | String | string | Ja |
+| email | String | string | Nej |
+| education | String | string | Nej |
+| skills | List<String> | array | Nej |
+| location | String | string | Nej |
 
 
 **Valideringsregel:**
