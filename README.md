@@ -29,7 +29,7 @@ Projektets fokus ligger på databashantering med MongoDB, Spring Data MongoDB, r
 
 | Databas | Namn |
 |---|---|
-| Ordinarie databas | TalenBridge |
+| Ordinarie databas | TalentBridge |
 | Testdatabas | TalentBridge_Test |
 
 Varje gruppmedlem använder ett eget Atlas-kluster, egna databasanvändare och egna anslutningsuppgifter.
