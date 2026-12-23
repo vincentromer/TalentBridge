@@ -12,11 +12,8 @@ public class Internship {
     private String location;
     private Boolean open;
 
-    public Internship(String title, String companyName, String location, Boolean open) {
+    public Internship(String title) {
         this.title = title;
-        this.companyName = companyName;
-        this.location = location;
-        this.open = open;
     }
 
     //region Getters
@@ -43,6 +40,21 @@ public class Internship {
 
     //endregion
 
+    //region Setters
+
+    public void setCompanyName(String companyName) {
+        this.companyName = companyName;
+    }
+
+    public void setLocation(String location) {
+        this.location = location;
+    }
+
+    public void setOpen(Boolean open) {
+        this.open = open;
+    }
+
+    //endregion
 
     @Override
     public String toString() {
