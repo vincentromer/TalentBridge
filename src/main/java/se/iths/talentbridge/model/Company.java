@@ -3,7 +3,7 @@ package se.iths.talentbridge.model;
 import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;
 
-@Document(collection = "Companies")
+@Document(collection = "companies")
 public class Company {
 
     @Id
@@ -54,12 +54,12 @@ public class Company {
 
     @Override
     public String toString() {
-        return "Company" + "(" +
-                "Name=" + (name.isBlank() ? "N/A" : name) +
-                ", Location=" + location +
-                ", Industry=" + industry +
-                ", AcceptsInterns=" + acceptsInterns +
-                ")";
+        return "Company{" +
+                "id='" + id + '\'' +
+                ", name='" + name + '\'' +
+                ", location='" + location + '\'' +
+                ", industry='" + industry + '\'' +
+                ", acceptsInterns=" + acceptsInterns +
+                '}';
     }
-
 }
