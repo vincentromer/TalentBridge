@@ -46,7 +46,7 @@ public class InternshipRepositoryTest {
         Internship retrievedInternship = foundInternship.get();
 
         // Kontrollerar att de hämtade värdena är korrekta.
-        assertEquals("Java Developer", retrievedInternship.getTitle());
+        assertEquals(internship.getTitle(), retrievedInternship.getTitle());
         assertEquals(internship.getCompanyName(), retrievedInternship.getCompanyName());
         assertEquals(internship.getLocation(), retrievedInternship.getLocation());
         assertEquals(internship.getOpen(), retrievedInternship.getOpen());
