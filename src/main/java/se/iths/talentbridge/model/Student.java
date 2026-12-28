@@ -7,6 +7,7 @@ import org.springframework.data.mongodb.core.mapping.Document;
 
 @Document(collection = "students")
 public class Student {
+
     @Id
     private String id;
 
@@ -18,9 +19,6 @@ public class Student {
 
     //Konstruktorn för att skapa en ny student
     public Student(String name) {
-        if (name == null || name.isBlank()) {
-            throw new IllegalArgumentException("Student must have a name!");
-        }
         this.name = name;
     }
 
