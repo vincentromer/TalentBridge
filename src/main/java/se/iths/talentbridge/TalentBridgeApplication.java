@@ -36,7 +36,7 @@ public class TalentBridgeApplication implements CommandLineRunner {
 
 		List<Internship> internships = internshipRepository.findAll();
 		for(Internship internship : internships){
-			System.out.println(internship);
+			IO.println(internship);
 		}
 	}
 
