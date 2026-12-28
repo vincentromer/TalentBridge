@@ -8,6 +8,7 @@ import org.springframework.dao.DataIntegrityViolationException;
 import se.iths.talentbridge.model.Student;
 
 import java.util.Optional;
+import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.*;
 
@@ -32,6 +33,10 @@ public class StudentRepositoryTest {
 
         //Arrange
         Student student = new Student("Woody");
+        student.setEmail("woody@test.com");
+        student.setEducation("Java Developer");
+        student.setSkills(List.of("Java", "MongoDB"));
+        student.setLocation("Stockholm");
 
         //Act
         Student savedStudent = studentRepository.save(student);
@@ -45,6 +50,10 @@ public class StudentRepositoryTest {
         Student retrievedStudent = foundStudent.get();
 
         assertEquals("Woody", retrievedStudent.getName());
+        assertEquals("woody@test.com", retrievedStudent.getEmail());
+        assertEquals("Java Developer", retrievedStudent.getEducation());
+        assertEquals(List.of("Java", "MongoDB"), retrievedStudent.getSkills());
+        assertEquals("Stockholm", retrievedStudent.getLocation());
 
     }
 

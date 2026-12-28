@@ -1,5 +1,7 @@
 package se.iths.talentbridge.model;
 
+import java.util.List;
+
 import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;
 
@@ -11,7 +13,7 @@ public class Student {
     private String name;
     private String email;
     private String education;
-    private String skills;
+    private List<String> skills;
     private String location;
 
     //Konstruktorn för att skapa en ny student
@@ -36,7 +38,7 @@ public class Student {
         return education;
     }
 
-    public String getSkills() {
+    public List<String> getSkills() {
         return skills;
     }
 
@@ -53,7 +55,7 @@ public class Student {
         this.education = education;
     }
 
-    public void setSkills(String skills) {
+    public void setSkills(List<String> skills) {
         this.skills = skills;
     }
 
