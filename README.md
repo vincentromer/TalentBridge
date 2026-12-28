@@ -50,7 +50,7 @@ Samtliga collections ska finnas i båda databaserna med identiska valideringsreg
 | name | String | string | Ja |
 | email | String | string | Nej |
 | education | String | string | Nej |
-| skills | List<String> | array | Nej |
+| skills | String | string | Nej |
 | location | String | string | Nej |
 
 
