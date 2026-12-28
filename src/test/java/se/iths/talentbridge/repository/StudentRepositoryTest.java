@@ -62,8 +62,7 @@ public class StudentRepositoryTest {
     void shouldRejectStudentWithoutName() {
         Student student = new Student(null);
 
-        assertThrows(DataIntegrityViolationException.class, () -> {
-            studentRepository.save(student);
-        });
+        assertThrows(DataIntegrityViolationException.class,
+                () -> studentRepository.save(student));
     }
 }
