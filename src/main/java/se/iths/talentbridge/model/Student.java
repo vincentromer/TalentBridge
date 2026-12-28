@@ -18,6 +18,9 @@ public class Student {
 
     //Konstruktorn för att skapa en ny student
     public Student(String name) {
+        if (name == null || name.isBlank()) {
+            throw new IllegalArgumentException("Student must have a name!");
+        }
         this.name = name;
     }
 

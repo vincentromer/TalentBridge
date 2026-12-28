@@ -60,10 +60,8 @@ public class StudentRepositoryTest {
     //Test för namn på student som nekas
     @Test
     void shouldRejectStudentWithoutName() {
-        Student student = new Student(null);
-
-        assertThrows(DataIntegrityViolationException.class, () -> {
-            studentRepository.save(student);
+        assertThrows(IllegalArgumentException.class, () -> {
+            new Student(null);
         });
     }
 }
