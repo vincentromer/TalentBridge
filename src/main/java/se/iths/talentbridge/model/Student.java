@@ -16,59 +16,48 @@ public class Student {
 
     //Konstruktorn för att skapa en ny student
     public Student(String name) {
-
         this.name = name;
     }
 
     //region Getters
     public String getId() {
-
         return id;
     }
 
     public String getName() {
-
         return name;
     }
 
     public String getEmail() {
-
         return email;
     }
 
     public String getEducation() {
-
         return education;
     }
 
     public String getSkills() {
-
         return skills;
     }
 
     public String getLocation() {
-
         return location;
     }
 
     //region Setters
     public void setEmail(String email) {
-
         this.email = email;
     }
 
     public void setEducation(String education) {
-
         this.education = education;
     }
 
     public void setSkills(String skills) {
-
         this.skills = skills;
     }
 
     public void setLocation(String location) {
-
         this.location = location;
     }
 
@@ -83,5 +72,4 @@ public class Student {
                 ", location='" + location + '\'' +
                 '}';
     }
-
 }
