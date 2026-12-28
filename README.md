@@ -2,7 +2,7 @@
 
 ## Projektbeskrivning
 
-TalentBridge är en applikation med syftet att samla information om LIA-sökande studenter, företag och tillgängliga LIA-platser.
+TalentBridge är ***ett tekniskt demonstrationsprojekt med databaskoppling*** med syftet att samla information om LIA-sökande studenter, företag och tillgängliga LIA-platser.
 
 Projektets fokus ligger på databashantering med MongoDB, Spring Data MongoDB, repository-tester och samarbete i GitHub.
 
@@ -170,3 +170,45 @@ körs under testning.
 
 Spring Boot-bannern är avstängd och loggnivån är satt till WARN för att begränsa konsolutskrifterna.
 Varningar och felmeddelanden visas fortfarande.
+
+## Applikationens funktionalitet
+
+Applikationen demonstrerar kommunikation mellan Java och MongoDB genom Spring Data MongoDB.
+
+Vid start av applikationen:
+
+1. Skapas exempelobjekt för Student, Company och Internship.
+2. Sparas objekten i respektive collection.
+3. Hämtas samtliga dokument från respektive collection.
+4. Skrivs dokumentens information ut i konsolen.
+
+## Databasanvändare och behörigheter
+
+Varje gruppmedlem använder två separata databasanvändare.
+
+| Användare | Databas | Behörighet |
+|---|---|---|
+| Ordinarie användare | TalentBridge | readWrite |
+| Testanvändare | TalentBridge_Test | readWrite |
+
+
+## Repository-tester
+
+Repository-testerna körs mot en separat testdatabas för att undvika att ordinarie data påverkas.
+
+Varje repository testas genom två testfall:
+
+- Ett giltigt dokument kan sparas och hämtas.
+- Ett dokument som saknar ett obligatoriskt innehållsfält avvisas av databasens valideringsregler.
+
+Testerna använder JUnit och Spring Data MongoDB.
+
+Inför testkörningen måste miljövariabeln MONGODB_TEST_URI konfigureras.
+
+## Arbetsprocess
+
+- Utveckling sker i separata branches.
+- Varje gruppmedlem ansvarar för sin dokumentklass, sitt repository och sina tester.
+- Ändringar integreras i main genom Pull Requests.
+- Pull Requests granskas av en annan gruppmedlem.
+- Slutkontroll genomförs gemensamt.
