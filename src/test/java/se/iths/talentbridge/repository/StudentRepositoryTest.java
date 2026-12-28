@@ -19,7 +19,7 @@ public class StudentRepositoryTest {
     @Autowired
     private StudentRepository studentRepository;
 
-    //Rensar databasen före varje test
+    //Rensar collectionen i testdatabasen före varje test
     @BeforeEach
     void setUp() {
         studentRepository.deleteAll();
@@ -34,7 +34,7 @@ public class StudentRepositoryTest {
         Student student = new Student("Woody");
 
         //Act
-        student savedStudent = studentRepository.save(student);
+        Student savedStudent = studentRepository.save(student);
 
         Optional<Student> foundStudent =
                 studentRepository.findById(savedStudent.getId());
@@ -42,9 +42,9 @@ public class StudentRepositoryTest {
         //Assert
         assertTrue(foundStudent.isPresent());
 
-        Student retrivedStudent = foundStudent.get();
+        Student retrievedStudent = foundStudent.get();
 
-        assertEquals("Woody", retrivedStudent.getName());
+        assertEquals("Woody", retrievedStudent.getName());
 
     }
 
